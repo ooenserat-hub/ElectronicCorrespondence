@@ -1,0 +1,6 @@
+@CorrespondenceWebService_HostAddress = http://localhost:5274
+
+GET {{CorrespondenceWebService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
